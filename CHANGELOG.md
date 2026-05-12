@@ -1,5 +1,13 @@
 # client-sdk-android
 
+## 2.25.3
+
+### Patch Changes
+
+- Update libwebrtc to 144.7559.05 - [#936](https://github.com/livekit/client-sdk-android/pull/936) ([@davidliu](https://github.com/davidliu))
+
+- Fix byte streams not sending the name of the bytestream - [#939](https://github.com/livekit/client-sdk-android/pull/939) ([@davidliu](https://github.com/davidliu))
+
 ## 2.25.2
 
 ### Patch Changes
